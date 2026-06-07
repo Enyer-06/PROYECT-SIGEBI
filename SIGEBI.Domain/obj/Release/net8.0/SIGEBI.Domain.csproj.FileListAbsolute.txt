@@ -1,0 +1,11 @@
+C:\Users\enyer\.gemini\antigravity\scratch\SIGEBI\SIGEBI.Domain\bin\Release\net8.0\SIGEBI.Domain.deps.json
+C:\Users\enyer\.gemini\antigravity\scratch\SIGEBI\SIGEBI.Domain\bin\Release\net8.0\SIGEBI.Domain.dll
+C:\Users\enyer\.gemini\antigravity\scratch\SIGEBI\SIGEBI.Domain\bin\Release\net8.0\SIGEBI.Domain.pdb
+C:\Users\enyer\.gemini\antigravity\scratch\SIGEBI\SIGEBI.Domain\obj\Release\net8.0\SIGEBI.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\enyer\.gemini\antigravity\scratch\SIGEBI\SIGEBI.Domain\obj\Release\net8.0\SIGEBI.Domain.AssemblyInfoInputs.cache
+C:\Users\enyer\.gemini\antigravity\scratch\SIGEBI\SIGEBI.Domain\obj\Release\net8.0\SIGEBI.Domain.AssemblyInfo.cs
+C:\Users\enyer\.gemini\antigravity\scratch\SIGEBI\SIGEBI.Domain\obj\Release\net8.0\SIGEBI.Domain.csproj.CoreCompileInputs.cache
+C:\Users\enyer\.gemini\antigravity\scratch\SIGEBI\SIGEBI.Domain\obj\Release\net8.0\SIGEBI.Domain.dll
+C:\Users\enyer\.gemini\antigravity\scratch\SIGEBI\SIGEBI.Domain\obj\Release\net8.0\refint\SIGEBI.Domain.dll
+C:\Users\enyer\.gemini\antigravity\scratch\SIGEBI\SIGEBI.Domain\obj\Release\net8.0\SIGEBI.Domain.pdb
+C:\Users\enyer\.gemini\antigravity\scratch\SIGEBI\SIGEBI.Domain\obj\Release\net8.0\ref\SIGEBI.Domain.dll
