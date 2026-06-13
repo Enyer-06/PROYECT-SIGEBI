@@ -1,0 +1,19 @@
+# Directorios de compilación
+bin/
+obj/
+
+# Archivos de usuario de Visual Studio
+*.user
+*.suo
+.vs/
+
+# Directorios de NuGet
+packages/
+*.nupkg
+
+# Archivos de configuración de riders y otros IDEs
+.idea/
+*.DotSettings.user
+
+# Archivos de publicación
+publish/
